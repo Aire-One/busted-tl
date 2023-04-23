@@ -1,0 +1,9 @@
+{
+  "cSpell.words": ["fname", "luacheckrc", "rockspec", "traceback"],
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "files.associations": {
+    ".luacheckrc": "lua",
+    "*.rockspec": "lua"
+  }
+}
