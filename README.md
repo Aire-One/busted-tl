@@ -54,3 +54,15 @@ luarocks --local install busted-tl-dev-1.rockspec
 ```sh
 luarocks --local test
 ```
+
+## Release
+
+The version name should be `vMAJOR.MINOR.PATCH`, e.g. `v1.2.3`. Only the
+generated rockspec filename skip the `v` prefix, e.g. `busted-tl-1.2.3-1.rockspec`.
+
+```sh
+git tag v$VERSION
+git push origin v$VERSION
+luarocks new_version --tag v$VERSION
+luarocks upload busted-tl-$VERSION-1.rockspec
+```
