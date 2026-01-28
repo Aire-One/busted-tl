@@ -2,8 +2,10 @@
   "name": "Debian",
   "image": "mcr.microsoft.com/devcontainers/base:bullseye",
   "features": {
-    "ghcr.io/aire-one/devcontainer-features/lua:latest": {},
-    "ghcr.io/aire-one/devcontainer-features/luarocks:latest": {}
+    "ghcr.io/Aire-One/devcontainer-features/lua:2": {
+      "version": "5.4.8"
+    },
+    "ghcr.io/aire-one/devcontainer-features/luarocks:2": {}
   },
   "postCreateCommand": "luarocks install --local --only-deps busted-tl-dev-1.rockspec",
   // This is the result of `luarocks path` command. It adds the local luarocks path to the environment variables.
